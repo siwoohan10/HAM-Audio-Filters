@@ -1,0 +1,5 @@
+numpy
+pyqtgraph
+sounddevice
+scipy
+PyQt6
